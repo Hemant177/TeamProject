@@ -1,3 +1,3 @@
 function enterSystem() {
-    window.location.href = "dashboard.html";
+    window.location.href = "login.html";
 }

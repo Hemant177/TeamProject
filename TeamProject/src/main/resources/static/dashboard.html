@@ -23,6 +23,7 @@
         <a href="add-intake.html">Intake</a>
         <a href="view-staff.html">Staff</a>
         <a href="view-staff.html">Exam</a>
+        <button onclick="logout()" style="background: #e74c3c; color: white; border: none; padding: 8px 16px; border-radius: 5px; cursor: pointer; margin-left: 10px;">Logout</button>
     </div>
 </nav>
 
@@ -86,12 +87,11 @@
         document.getElementById("courseCount").innerText = count;
     });
 
-fetch("http://localhost:8080/api/staff/count")
+    fetch("http://localhost:8080/api/staff/count")
     .then(res => res.json())
     .then(count => {
         document.getElementById("staffCount").innerText = count;
     });
-
 </script>
 </body>
 </html>

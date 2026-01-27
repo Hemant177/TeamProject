@@ -5,3 +5,4 @@ function logout() {
     }).then(() => {
         window.location.href = '/login.html?logout=true';
     });
+}
